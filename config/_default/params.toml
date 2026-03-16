@@ -1,5 +1,5 @@
-colorScheme = "blowfish"
-defaultAppearance = "dark"
+colorScheme = "warm-notebook"
+defaultAppearance = "light"
 autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = true

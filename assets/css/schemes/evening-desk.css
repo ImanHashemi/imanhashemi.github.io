@@ -1,0 +1,44 @@
+:root {
+  /* Font configuration for this variation */
+  --font-body: 'Literata', Georgia, serif;
+  --font-heading: 'Literata', Georgia, serif;
+  --font-size-base: 12.5pt;
+  --line-height-body: 1.75;
+
+  /* Neutral: warm paper to deep ink */
+  --color-neutral: 245, 240, 232;
+  --color-neutral-50: 245, 240, 232;
+  --color-neutral-100: 238, 230, 218;
+  --color-neutral-200: 225, 215, 200;
+  --color-neutral-300: 200, 188, 168;
+  --color-neutral-400: 168, 155, 135;
+  --color-neutral-500: 135, 122, 105;
+  --color-neutral-600: 105, 92, 75;
+  --color-neutral-700: 78, 68, 52;
+  --color-neutral-800: 44, 36, 22;
+  --color-neutral-900: 23, 19, 16;
+
+  /* Primary: amber/gold */
+  --color-primary-50: 252, 246, 230;
+  --color-primary-100: 248, 235, 200;
+  --color-primary-200: 238, 215, 158;
+  --color-primary-300: 225, 192, 115;
+  --color-primary-400: 210, 168, 60;
+  --color-primary-500: 184, 134, 11;
+  --color-primary-600: 158, 115, 8;
+  --color-primary-700: 130, 95, 5;
+  --color-primary-800: 102, 75, 3;
+  --color-primary-900: 75, 55, 2;
+
+  /* Secondary: muted copper */
+  --color-secondary-50: 248, 242, 236;
+  --color-secondary-100: 238, 228, 215;
+  --color-secondary-200: 220, 205, 185;
+  --color-secondary-300: 198, 178, 155;
+  --color-secondary-400: 172, 148, 122;
+  --color-secondary-500: 139, 109, 80;
+  --color-secondary-600: 118, 90, 65;
+  --color-secondary-700: 95, 72, 50;
+  --color-secondary-800: 72, 55, 38;
+  --color-secondary-900: 52, 40, 28;
+}
