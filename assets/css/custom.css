@@ -1,0 +1,65 @@
+/* ============================================
+   Human-Centered Blog Design - Shared Styles
+   ============================================
+   Font and size variables are set per-scheme
+   in assets/css/schemes/{name}.css
+   ============================================ */
+
+/* Base typography */
+html {
+  font-size: var(--font-size-base, 12pt);
+}
+
+body {
+  font-family: var(--font-body, sans-serif);
+  line-height: var(--line-height-body, 1.7);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading, serif);
+}
+
+/* Prose content (article body) */
+.prose {
+  font-family: var(--font-body, sans-serif);
+  line-height: var(--line-height-body, 1.7);
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  font-family: var(--font-heading, serif);
+}
+
+/* Squiggle divider for <hr> */
+hr {
+  border: none;
+  height: 24px;
+  background: none;
+  text-align: center;
+}
+
+hr::after {
+  content: '~';
+  font-size: 1.5rem;
+  letter-spacing: 0.5em;
+  opacity: 0.3;
+}
+
+/* Code blocks: slightly rounded, warm feel */
+pre {
+  border-radius: 8px !important;
+}
+
+code {
+  border-radius: 4px;
+}
+
+/* Blockquotes: thicker, warmer border */
+blockquote {
+  border-left-width: 3px;
+}
+
+/* Readable content width */
+.max-w-prose {
+  max-width: 68ch;
+}
