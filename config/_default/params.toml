@@ -1,5 +1,5 @@
-colorScheme = "warm-notebook"
-defaultAppearance = "light"
+colorScheme = "evening-desk"
+defaultAppearance = "dark"
 autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = true
